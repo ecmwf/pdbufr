@@ -29,7 +29,7 @@ python-version = "3.13"
 
 [package]
 allow-stale-deps = true
-ci-pre-commit = false
+ci-pre-commit = true
 ci-schedule = "from-dependencies+21"
 compiler-inputs = []
 fork-pull-requests = false
