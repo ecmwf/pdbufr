@@ -37,7 +37,3 @@ full-history = true
 name = "pdbufr"
 repo = "ecmwf/pdbufr"
 visibility = "public"
-
-[[trigger-downstream]]
-ref = "develop"
-repo = "ecmwf/earthkit-data"
